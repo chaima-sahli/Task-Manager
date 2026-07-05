@@ -23,7 +23,7 @@
   <br />
   <br />
   
- <img width="1920" height="1085" alt="Image" src="https://github.com/user-attachments/assets/e3ee46e9-4363-4bcb-9fd4-1069b1290eba" />
+<img width="1916" height="1081" alt="Image" src="https://github.com/user-attachments/assets/3a8a7c68-958a-4b36-b7de-746fce552448" />
 </div>
 
 ---
@@ -71,15 +71,6 @@
 
 ---
 
-## Features in Progress
-
-| Feature | Status | Priority |
-|---------|--------|----------|
-| Dark Mode | Planning | High |
-| Export/Import Tasks | Planning | Medium |
-| Email Notifications | Planning | Medium |
-| Task Comments | Planning | Medium |
-| File Attachments | Planning | Low |
 
 ## Tech Stack
 
@@ -129,6 +120,7 @@ taskor/
 │   │   ├── contexts/    # Auth context
 │   │   ├── hooks/       # Custom hooks
 │   │   ├── services/    # API calls
+│   │   ├── utils/       # Utilities
 │   │   └── App.jsx      # Main app
 │   └── index.html
 └── README.md
@@ -195,6 +187,8 @@ cd frontend && npm run dev
 
 ##  Video Demo
 https://github.com/user-attachments/assets/c6e00fa0-cfdd-4643-96c2-4d71cc1c26a0
+
+
 
 
 <div align="center">
