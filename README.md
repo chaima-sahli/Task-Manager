@@ -18,12 +18,12 @@
   <a href="#-features">Features</a> •
   <a href="#tech-stack">Tech Stack</a> •
   <a href="#api-documentation">API Documentation</a> •
-  <a href="#live-demo">Live Demo (soon)</a> 
+  <a href="#video-demo">Video Demo</a> 
   
   <br />
   <br />
   
-  <!-- <img src="https://via.placeholder.com/800x400/FAF4E3/131214?text=Taskor+Screenshot" alt="Taskor Screenshot" width="80%" /> -->
+ <img width="1920" height="1085" alt="Image" src="https://github.com/user-attachments/assets/e3ee46e9-4363-4bcb-9fd4-1069b1290eba" />
 </div>
 
 ---
@@ -193,8 +193,8 @@ cd frontend && npm run dev
 
 
 
-##  Live Demo
-**soon**
+##  Video Demo
+https://github.com/user-attachments/assets/c6e00fa0-cfdd-4643-96c2-4d71cc1c26a0
 
 
 <div align="center">
