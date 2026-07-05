@@ -13,11 +13,35 @@ const Login = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     
-    // Password validation
+    // Password validation for registration
     if (!isLogin) {
-      const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
-      if (!passwordRegex.test(password)) {
-        toast.error('Password must be 8+ characters with uppercase, lowercase, number, and special character');
+      // Check length
+      if (password.length < 8) {
+        toast.error('Password must be at least 8 characters long');
+        return;
+      }
+      
+      // Check for uppercase
+      if (!/[A-Z]/.test(password)) {
+        toast.error('Password must contain at least one uppercase letter');
+        return;
+      }
+      
+      // Check for lowercase
+      if (!/[a-z]/.test(password)) {
+        toast.error('Password must contain at least one lowercase letter');
+        return;
+      }
+      
+      // Check for number
+      if (!/[0-9]/.test(password)) {
+        toast.error('Password must contain at least one number');
+        return;
+      }
+      
+      // Check for special character (anything not a letter or number)
+      if (!/[^A-Za-z0-9]/.test(password)) {
+        toast.error('Password must contain at least one special character');
         return;
       }
     }
@@ -59,7 +83,7 @@ const Login = () => {
 
       <div className='relative w-full max-w-md'>
         {/* Sticker/decal */}
-        <div className='absolute -top-6 -right-6 z-10 rotate-12'>
+        <div className='absolute -top-1.5 -right-3 z-10 rotate-20'>
           <div
             className='px-3 py-1 text-xs font-bold uppercase'
             style={{ backgroundColor: "#F6D76A", border: "2px solid #131214" }}

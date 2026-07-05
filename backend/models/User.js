@@ -21,15 +21,6 @@ const userSchema = new mongoose.Schema({
     type: String,
     required: true,
     minlength: 8,
-    validate: {
-      validator: function(v) {
-        // Password must contain at least:
-        // - 1 uppercase letter, 1 lowercase letter,1 special character, 1 number
-       
-        return /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/.test(v);
-      },
-      message: 'Password must be at least 8 characters and contain uppercase, lowercase, number, and special character'
-    }
   }
 }, { timestamps: true });
 
