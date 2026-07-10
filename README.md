@@ -100,8 +100,7 @@
 ```
 ├── ESLint
 ├── Prettier
-├── Git
-└── GitHub Actions (coming soon)
+└── Git
 ```
 
 ### 📁 Project Structure
